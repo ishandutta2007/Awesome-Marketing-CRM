@@ -1,6 +1,13 @@
-# Awesome-Marketing-CRM
+![Awesome Marketing CRM](assets/banner.svg)
 
-## Top Marketing CRM Ecosystem
+<p align="left">
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awssome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🚀 Awesome-Marketing-CRM
+
+## 🌟 Top Marketing CRM Ecosystem
 
 
 
@@ -28,125 +35,69 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global CRM market is valued at **$85B–$126B** in 2026 (with standalone marketing automation estimated at **$8B–$47B+** depending on scope, growing at ~11%–15% CAGR). The sector is **concentrated at the enterprise top tier**—where giants like Salesforce and HubSpot command major market share—yet **heavily fragmented across SMB and specialized point solutions**, with hundreds of niche email, SMS, and composable automation tools competing horizontally.
 
-- [Disclaimer](#disclaimer)
+## ☁️ SaaS/Hosted Platforms
 
 
 
-## SaaS/Hosted Platforms
+| Platform | Description | Starting Price | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Salesforce Marketing Cloud](https://www.salesforce.com/)** | Enterprise marketing automation—email, mobile, social, and advertising on one platform with deep Salesforce CRM integration. | $1,500/org/mo (Growth Edition, billed annually; Starter Suite from $25/user/mo) | No self-serve free trial for core Marketing Cloud; guided live demo or POC only (Developer Edition covers core CRM only) | $41.53B annual revenue (FY2026); ~$125B–$200B+ market cap |
+| **[HubSpot CRM](https://www.hubspot.com/)** | All-in-one CRM and marketing platform—contacts, deals, email marketing, automation, and reporting for SMB and mid-market teams. | $20/seat/mo (Starter list price; ~$7–$10/seat/mo promo; Marketing Hub Pro from $800/mo) | Forever-free tier: up to 2 users, 2,000 email sends/mo, 1 deal pipeline, 10 custom properties, HubSpot branding | $3.13B annual revenue (FY2025); ~$7.8B–$8.5B market cap |
+| **[Zoho CRM](https://www.zoho.com/crm/)** | CRM with marketing automation—leads, contacts, deals, email, and workflow automation integrated with Zoho's business suite. | $14/user/mo (Standard, billed annually; $20/user/mo monthly) | Forever-free tier: up to 3 users, 5,000 records total, 1 GB storage, standard reports only | ~$1.45B annual revenue (FY2025); ~$12.4B est. valuation |
+| **[Klaviyo](https://www.klaviyo.com/)** | Marketing automation for ecommerce—email, SMS, and segmentation tied to Shopify and ecommerce data for DTC brands. | $20/mo (Email plan for 500 active profiles; $25/mo Marketing plan) | Forever-free tier: up to 250 active profiles, 500 email sends/mo, $5 (150) SMS credits, Klaviyo branding | $1.23B annual revenue (FY2025); ~$5.1B–$5.5B market cap |
+| **[Freshmarketer (Freshworks)](https://www.freshworks.com/)** | Marketing automation within Freshworks CRM—email campaigns, automation, and lead management integrated with Freshsales and Freshdesk. | $15/mo (billed annually) | Forever-free tier: 100–500 marketing contacts & limited monthly email sends; 14-day free trial for paid tiers | $838.8M annual revenue (FY2025); ~$2.8B–$2.9B market cap |
+| **[ActiveCampaign](https://www.activecampaign.com/)** | Marketing automation and email marketing—behavioral triggers, segmentation, and CRM integration for SMBs and mid-market. | $15/mo (Starter for 1,000 contacts, billed annually; $19/mo monthly) | 14-day free trial (no card required): Pro features, capped at 100 contacts, 100 total email sends, 1 user seat | ~$250M–$290M+ est. ARR; $3B last reported valuation |
+| **[Brevo (formerly Sendinblue)](https://www.brevo.com/)** | Email marketing and CRM platform—campaigns, automation, SMS, and transactional email for SMBs. | $9/mo (Starter for 5,000 emails/mo; ~$8.08/mo billed annually) | Forever-free tier: 300 emails/day (~9,000/mo), up to 100,000 contacts, 2,000 automation contacts, 1 user, Brevo branding | ~$218M+ ARR (€200M+); >$1B unicorn valuation |
+| **[Pipedrive](https://www.pipedrive.com/)** | Sales-focused CRM—pipeline management, email integration, and automation for sales teams wanting simplicity. | $14/seat/mo (Lite, billed annually; $24/seat/mo monthly) | 14-day free trial (no card required; no permanent free tier); all core features unlocked during trial | ~$207M est. annual revenue; $1.5B acquisition valuation |
+| **[Keap](https://www.keap.com/)** | CRM and marketing automation for small businesses—email campaigns, automation, and sales pipeline management for service SMBs. | $299/mo (monthly billing, 2 users & 1,500 contacts; ~$250/mo billed annually) | 14-day free trial (no card required): sandbox UI access, capped at 25 total emails, SMS & live payments disabled | ~$70M–$85M est. annual revenue; $80M acquisition price (Thryv) |
 
 
 
-- **[HubSpot CRM](https://www.hubspot.com/)**  
+## 🔓 Open-Source GitHub Projects
 
-  **All-in-one CRM and marketing platform**—contacts, deals, email marketing, automation, and reporting. Free tier available; paid tiers scale by contacts and features. The benchmark for SMB and mid-market CRM.
+- **[Twenty](https://github.com/twentyhq/twenty)** [![GitHub stars](https://img.shields.io/github/stars/twentyhq/twenty?style=social&color=white)](https://github.com/twentyhq/twenty/stargazers)  
+  **Open-source Salesforce alternative**—AGPL-3.0, TypeScript/NestJS/React. **Modern UI**: Notion-like interface with Airtable-style tables and Kanban pipelines. **Custom objects and fields** with no SQL migrations, **workflow automation** with triggers and actions, **full RBAC**, **GraphQL + REST API**, and **native MCP server** on Twenty Cloud. **Best for**: technical teams wanting a modern CRM they can extend as code with full data ownership and no per-seat fees.
 
+- **[Listmonk](https://github.com/knadh/listmonk)** [![GitHub stars](https://img.shields.io/github/stars/knadh/listmonk?style=social&color=white)](https://github.com/knadh/listmonk/stargazers)  
+  **Self-hosted newsletter and mailing list manager**—single Go binary alongside PostgreSQL. **Features**: one-way mailing lists with single/double opt-in, SQL-based subscriber segmentation, built-in analytics, **visual drag-and-drop email builder**, high-throughput multi-SMTP queues, transactional mails via API, and messenger webhooks (SMS, WhatsApp, FCM). **Best for**: newsletter publishers and marketing teams wanting high-performance self-hosted email campaigns without per-subscriber fees.
 
+- **[Mautic](https://github.com/mautic/mautic)** [![GitHub stars](https://img.shields.io/github/stars/mautic/mautic?style=social&color=white)](https://github.com/mautic/mautic/stargazers)  
+  **The most mature open-source marketing automation platform**—PHP/Symfony. **Core capabilities**: **visual campaign builder** with drag-and-drop nodes, **behavioral triggers**, **smart segmentation**, **dynamic content blocks**, and **progressive profiling** forms. **Multi-channel**: email, SMS, social media, and web notifications, plus native CRM integrations (HubSpot, Salesforce, Zoho, Dynamics) and GDPR compliance. **Best for**: marketing teams wanting enterprise-level automation with full data ownership and no per-seat pricing.
 
-- **[Salesforce Marketing Cloud](https://www.salesforce.com/)**  
+- **[SuiteCRM](https://github.com/salesagility/SuiteCRM)** [![GitHub stars](https://img.shields.io/github/stars/salesagility/SuiteCRM?style=social&color=white)](https://github.com/salesagility/SuiteCRM/stargazers)  
+  **Mature enterprise open-source CRM**—PHP-based SugarCRM fork with robust sales, marketing, and customer service automation, campaign management, lead nurturing, and workflow modules. **Best for**: organizations wanting a battle-tested, feature-rich on-premise CRM suite.
 
-  **Enterprise marketing automation**—email, mobile, social, and advertising on one platform. Deep integration with Salesforce CRM and Commerce Cloud. Quote-based enterprise pricing.
+- **[Frappe CRM](https://github.com/frappe/crm)** [![GitHub stars](https://img.shields.io/github/stars/frappe/crm?style=social&color=white)](https://github.com/frappe/crm/stargazers)  
+  **Fully featured open-source CRM**—AGPL-3.0, Python/Frappe + Vue. **Agent-first**: MCP support, agentic CRM capabilities, leads, contacts, pipelines, WhatsApp integration, and seamless extension into the Frappe/ERPNext ecosystem. **Best for**: teams wanting a modern, agent-ready CRM with marketing and sales modules.
 
+- **[EspoCRM](https://github.com/espocrm/espocrm)** [![GitHub stars](https://img.shields.io/github/stars/espocrm/espocrm?style=social&color=white)](https://github.com/espocrm/espocrm/stargazers)  
+  **Open-source PHP CRM platform**—AGPL-3.0, PHP 8.3–8.5. **Features**: lead, contact, sales, marketing, and support case management with metadata-driven JSON Schema customization and REST API + SPA frontend. **Best for**: mid-market on-premise deployments needing full transparency and control over data location.
 
+- **[Postal](https://github.com/postalserver/postal)** [![GitHub stars](https://img.shields.io/github/stars/postalserver/postal?style=social&color=white)](https://github.com/postalserver/postal/stargazers)  
+  **Open-source, self-hosted mail server** providing transactional and marketing email capabilities as an alternative to SendGrid, Mailgun, or Postmark. **Best for**: teams wanting full control over email sending infrastructure with SMTP server, background workers, and Prometheus metrics.
 
-- **[ActiveCampaign](https://www.activecampaign.com/)**  
+- **[Dittofeed](https://github.com/dittofeed/dittofeed)** [![GitHub stars](https://img.shields.io/github/stars/dittofeed/dittofeed?style=social&color=white)](https://github.com/dittofeed/dittofeed/stargazers)  
+  **Open-source customer messaging automation** across email, SMS, push, WhatsApp, and Slack with visual journey orchestration. **Best for**: teams wanting multi-channel messaging automation beyond email alone.
 
-  **Marketing automation and email marketing**—behavioral triggers, segmentation, and CRM integration. Positioned for SMBs and mid-market businesses wanting automation without enterprise complexity.
+- **[Mailtrain](https://github.com/Mailtrain-org/mailtrain)** [![GitHub stars](https://img.shields.io/github/stars/Mailtrain-org/mailtrain?style=social&color=white)](https://github.com/Mailtrain-org/mailtrain/stargazers)  
+  **Self-hosted newsletter platform** for campaign sending, subscriber lists, and template management. **Best for**: simple newsletter campaigns without the full Mautic feature set.
 
-
-
-- **[Keap](https://www.keap.com/)**  
-
-  **CRM and marketing automation for small businesses**—email campaigns, automation, and sales pipeline management. Positioned for service-based SMBs.
-
-
-
-- **[Zoho CRM](https://www.zoho.com/crm/)**  
-
-  **CRM with marketing automation**—leads, contacts, deals, email, and workflow automation. Integrated with Zoho's broader business suite.
-
-
-
-- **[Pipedrive](https://www.pipedrive.com/)**  
-
-  **Sales-focused CRM**—pipeline management, email integration, and automation. Positioned for sales teams wanting simplicity over marketing breadth.
-
-
-
-- **[Klaviyo](https://www.klaviyo.com/)**  
-
-  **Marketing automation for ecommerce**—email, SMS, and segmentation tied to Shopify and ecommerce data. Positioned for DTC brands.
-
-
-
-- **[Freshmarketer (Freshworks)](https://www.freshworks.com/)**  
-
-  **Marketing automation within Freshworks CRM**—email campaigns, automation, and lead management. Integrated with Freshsales and Freshdesk.
-
-
-
-- **[Brevo (formerly Sendinblue)](https://www.brevo.com/)**  
-
-  **Email marketing and CRM platform**—campaigns, automation, SMS, and transactional email. Positioned for SMBs wanting email and CRM in one.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Mautic](https://github.com/mautic/mautic)**  
-
-  **The most mature open-source marketing automation platform**—PHP/Symfony, **8,700 GitHub stars**, 9,000+ active community members, ~1,300–1,500 monthly downloads . **Core capabilities**: **visual campaign builder** with drag-and-drop nodes, triggers, and conditions; **behavioral triggers** based on page visits, email opens, form submissions, or API calls; **smart segmentation** with real-time database queries that automatically move contacts; **dynamic content blocks** personalizing headlines by contact properties; **progressive profiling** forms that adapt based on existing data . **Multi-channel**: email, SMS, social media, and web notifications from one dashboard . **CRM integrations**: native HubSpot, Salesforce, Zoho CRM, and Microsoft Dynamics . **Data ownership**: self-hosted keeps contacts, campaigns, and analytics on your infrastructure; **no per-seat pricing**—scale from 100 to 100,000 contacts without license fees . **GDPR compliance**: consent management, data reports, erasure requests, data retention policies, and audit logs . **Best for**: marketing teams wanting enterprise-level automation with full data ownership and no per-seat pricing.
-
-
-
-- **[Frappe CRM](https://github.com/frappe/crm)**  
-
-  **Fully featured open-source CRM**—**4,123 GitHub stars**, AGPL-3.0, JavaScript/Vue . **Agent-first**: MCP support, agentic CRM capabilities, and skill integrations . **Features**: leads, contacts, pipelines, account workflows, and sales management . Part of the Frappe/ERPNext ecosystem with shared infrastructure . **Best for**: teams already in the Frappe ecosystem wanting a modern, agent-ready CRM with marketing and sales modules.
-
-
-
-- **[Twenty](https://github.com/twentyhq/twenty)**  
-
-  **Open-source Salesforce alternative**—**45,000+ GitHub stars**, AGPL-3.0, TypeScript/NestJS/React . **Modern UI**: Notion-like interface with Airtable-style tables and Kanban pipelines . **Custom objects and fields** with no SQL migrations—model "Properties," "Legal Cases," or any domain object in the Data Model UI . **Workflow automation** with triggers and actions . **Full RBAC** and **GraphQL + REST API** where every object you create is instantly available . **Native MCP server** on Twenty Cloud for direct agent integration . **Self-hosted**: no per-seat license—flat compute cost regardless of team size . **Limitations**: reporting and forecasting are basic compared to Salesforce; workflow engine handles standard automation but not Salesforce Flow-level complexity . **Best for**: technical teams wanting a modern CRM they can extend as code, with full data ownership and no per-seat fees.
-
-
-
-- **[EspoCRM](https://github.com/espocrm/espocrm)**  
-
-  **Open-source PHP CRM platform**—**3,081 GitHub stars**, AGPL-3.0, PHP 8.3–8.5 . **Features**: lead, contact, sales, marketing, and support case management with full customization via extensions and custom entities . **Metadata-driven** via JSON Schema; REST API backend with SPA frontend . **Best for**: mid-market on-premise deployments needing full transparency and control over data location—accepting AGPL copyleft obligations.
-
-
-
-- **[Krayin CRM](https://github.com/krayin/laravel-crm)**  
-
-  **Free and open-source Laravel CRM**—**8,800+ GitHub stars**, Laravel + Vue.js . **Features**: CRM dashboard with real-time record monitoring, lead and opportunity management, email interaction tracking, **ACL** for role-based access, activities management, **Kanban visual leads**, unlimited custom fields, product creation, contact management, and **modular design** for customization . **Best for**: SMEs and enterprises wanting a Laravel-based CRM with complete customer lifecycle management.
-
-
-
-- **[Listmonk](https://github.com/knadh/listmonk)**  
-
-  **Self-hosted newsletter and mailing list manager**—single binary alongside PostgreSQL, **v7.0.0-beta.3** . **Features**: one-way mailing lists with single/double opt-in, SQL-based subscriber segmentation, built-in analytics, Go templating with 100+ functions, **visual drag-and-drop email builder**, multi-threaded high-throughput multi-SMTP queues, transactional mails via API, messenger webhooks (SMS, WhatsApp, FCM), OIDC SSO, granular roles, and built-in media library with S3 support . **Privacy**: full control for subscribers including data export and complete removal . **Best for**: newsletter publishers and marketing teams wanting high-performance self-hosted email campaigns without per-subscriber fees.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **Postal** — Open-source, self-hosted mail server providing transactional and marketing email capabilities as an alternative to Sendgrid, Mailgun, or Postmark . **Best for**: teams wanting full control over email sending infrastructure with SMTP server, background workers, and Prometheus metrics .
-
-- **Dittofeed** — Customer messaging automation across email, SMS, push, WhatsApp, and Slack . **Best for**: teams wanting multi-channel messaging automation beyond email alone.
-
-- **Mailtrain** — Self-hosted newsletter platform for campaign sending and subscriber lists . **Best for**: simple newsletter campaigns without the full Mautic feature set.
+- **[Krayin CRM](https://github.com/krayin/laravel-crm)** [![GitHub stars](https://img.shields.io/github/stars/krayin/laravel-crm?style=social&color=white)](https://github.com/krayin/laravel-crm/stargazers)  
+  **Free and open-source Laravel CRM**—Laravel + Vue.js. **Features**: real-time record monitoring, lead and opportunity management, email interaction tracking, ACL, Kanban visual leads, unlimited custom fields, and modular design. **Best for**: SMEs and Laravel developers wanting complete customer lifecycle management.
 
 
 
@@ -154,7 +105,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -172,7 +123,21 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Marketing-CRM&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Marketing-CRM&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Marketing-CRM&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Marketing-CRM&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for checking out **Awesome-Marketing-CRM**! 🙏 If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your team and community
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+## ⚠️ Disclaimer
 
 
 
