@@ -27,7 +27,7 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 
 
 
-**Open-source emphasis**: This category has a **genuine and active open-source presence**, led by **Mautic**—the most mature open-source marketing automation platform with **8,700+ GitHub stars**, visual campaign builder, behavioral triggers, smart segmentation, and native CRM integrations . **Frappe CRM** (4,100+ stars) provides a modern, agent-first CRM with MCP support . **Twenty** (45,000+ stars) is the open-source Salesforce alternative with custom objects, workflows, and full GraphQL/REST APIs . **EspoCRM** (3,100+ stars) and **Krayin CRM** (8,800+ stars) offer PHP/Laravel-based CRM foundations . The gap versus SaaS is **managed deliverability infrastructure and pre-built marketing content**—ActiveCampaign and Klaviyo bundle email sending with deliverability optimization, while open-source tools require you to connect your own SMTP infrastructure .
+**Open-source emphasis**: This category has a **genuine and active open-source presence**, led by **Mautic**—the most mature open-source marketing automation platform with **8,700+ GitHub_Stars**, visual campaign builder, behavioral triggers, smart segmentation, and native CRM integrations . **Frappe CRM** (4,100+ stars) provides a modern, agent-first CRM with MCP support . **Twenty** (45,000+ stars) is the open-source Salesforce alternative with custom objects, workflows, and full GraphQL/REST APIs . **EspoCRM** (3,100+ stars) and **Krayin CRM** (8,800+ stars) offer PHP/Laravel-based CRM foundations . The gap versus SaaS is **managed deliverability infrastructure and pre-built marketing content**—ActiveCampaign and Klaviyo bundle email sending with deliverability optimization, while open-source tools require you to connect your own SMTP infrastructure .
 
 
 
@@ -69,39 +69,39 @@ The global CRM market is valued at **$85B–$126B** in 2026 (with standalone mar
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[Twenty](https://github.com/twentyhq/twenty)** [![GitHub stars](https://img.shields.io/github/stars/twentyhq/twenty?style=social&color=white)](https://github.com/twentyhq/twenty/stargazers)  
+- **[Twenty](https://github.com/twentyhq/twenty)** [![GitHub_Stars](https://img.shields.io/github/stars/twentyhq/twenty?style=social&color=white)](https://github.com/twentyhq/twenty/stargazers)  
   **Open-source Salesforce alternative**—AGPL-3.0, TypeScript/NestJS/React. **Modern UI**: Notion-like interface with Airtable-style tables and Kanban pipelines. **Custom objects and fields** with no SQL migrations, **workflow automation** with triggers and actions, **full RBAC**, **GraphQL + REST API**, and **native MCP server** on Twenty Cloud. **Best for**: technical teams wanting a modern CRM they can extend as code with full data ownership and no per-seat fees.
 
-- **[Listmonk](https://github.com/knadh/listmonk)** [![GitHub stars](https://img.shields.io/github/stars/knadh/listmonk?style=social&color=white)](https://github.com/knadh/listmonk/stargazers)  
+- **[Listmonk](https://github.com/knadh/listmonk)** [![GitHub_Stars](https://img.shields.io/github/stars/knadh/listmonk?style=social&color=white)](https://github.com/knadh/listmonk/stargazers)  
   **Self-hosted newsletter and mailing list manager**—single Go binary alongside PostgreSQL. **Features**: one-way mailing lists with single/double opt-in, SQL-based subscriber segmentation, built-in analytics, **visual drag-and-drop email builder**, high-throughput multi-SMTP queues, transactional mails via API, and messenger webhooks (SMS, WhatsApp, FCM). **Best for**: newsletter publishers and marketing teams wanting high-performance self-hosted email campaigns without per-subscriber fees.
 
-- **[Mautic](https://github.com/mautic/mautic)** [![GitHub stars](https://img.shields.io/github/stars/mautic/mautic?style=social&color=white)](https://github.com/mautic/mautic/stargazers)  
+- **[Mautic](https://github.com/mautic/mautic)** [![GitHub_Stars](https://img.shields.io/github/stars/mautic/mautic?style=social&color=white)](https://github.com/mautic/mautic/stargazers)  
   **The most mature open-source marketing automation platform**—PHP/Symfony. **Core capabilities**: **visual campaign builder** with drag-and-drop nodes, **behavioral triggers**, **smart segmentation**, **dynamic content blocks**, and **progressive profiling** forms. **Multi-channel**: email, SMS, social media, and web notifications, plus native CRM integrations (HubSpot, Salesforce, Zoho, Dynamics) and GDPR compliance. **Best for**: marketing teams wanting enterprise-level automation with full data ownership and no per-seat pricing.
 
-- **[SuiteCRM](https://github.com/salesagility/SuiteCRM)** [![GitHub stars](https://img.shields.io/github/stars/salesagility/SuiteCRM?style=social&color=white)](https://github.com/salesagility/SuiteCRM/stargazers)  
+- **[SuiteCRM](https://github.com/salesagility/SuiteCRM)** [![GitHub_Stars](https://img.shields.io/github/stars/salesagility/SuiteCRM?style=social&color=white)](https://github.com/salesagility/SuiteCRM/stargazers)  
   **Mature enterprise open-source CRM**—PHP-based SugarCRM fork with robust sales, marketing, and customer service automation, campaign management, lead nurturing, and workflow modules. **Best for**: organizations wanting a battle-tested, feature-rich on-premise CRM suite.
 
-- **[Frappe CRM](https://github.com/frappe/crm)** [![GitHub stars](https://img.shields.io/github/stars/frappe/crm?style=social&color=white)](https://github.com/frappe/crm/stargazers)  
+- **[Frappe CRM](https://github.com/frappe/crm)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/crm?style=social&color=white)](https://github.com/frappe/crm/stargazers)  
   **Fully featured open-source CRM**—AGPL-3.0, Python/Frappe + Vue. **Agent-first**: MCP support, agentic CRM capabilities, leads, contacts, pipelines, WhatsApp integration, and seamless extension into the Frappe/ERPNext ecosystem. **Best for**: teams wanting a modern, agent-ready CRM with marketing and sales modules.
 
-- **[EspoCRM](https://github.com/espocrm/espocrm)** [![GitHub stars](https://img.shields.io/github/stars/espocrm/espocrm?style=social&color=white)](https://github.com/espocrm/espocrm/stargazers)  
+- **[EspoCRM](https://github.com/espocrm/espocrm)** [![GitHub_Stars](https://img.shields.io/github/stars/espocrm/espocrm?style=social&color=white)](https://github.com/espocrm/espocrm/stargazers)  
   **Open-source PHP CRM platform**—AGPL-3.0, PHP 8.3–8.5. **Features**: lead, contact, sales, marketing, and support case management with metadata-driven JSON Schema customization and REST API + SPA frontend. **Best for**: mid-market on-premise deployments needing full transparency and control over data location.
 
-- **[Postal](https://github.com/postalserver/postal)** [![GitHub stars](https://img.shields.io/github/stars/postalserver/postal?style=social&color=white)](https://github.com/postalserver/postal/stargazers)  
+- **[Postal](https://github.com/postalserver/postal)** [![GitHub_Stars](https://img.shields.io/github/stars/postalserver/postal?style=social&color=white)](https://github.com/postalserver/postal/stargazers)  
   **Open-source, self-hosted mail server** providing transactional and marketing email capabilities as an alternative to SendGrid, Mailgun, or Postmark. **Best for**: teams wanting full control over email sending infrastructure with SMTP server, background workers, and Prometheus metrics.
 
-- **[Dittofeed](https://github.com/dittofeed/dittofeed)** [![GitHub stars](https://img.shields.io/github/stars/dittofeed/dittofeed?style=social&color=white)](https://github.com/dittofeed/dittofeed/stargazers)  
+- **[Dittofeed](https://github.com/dittofeed/dittofeed)** [![GitHub_Stars](https://img.shields.io/github/stars/dittofeed/dittofeed?style=social&color=white)](https://github.com/dittofeed/dittofeed/stargazers)  
   **Open-source customer messaging automation** across email, SMS, push, WhatsApp, and Slack with visual journey orchestration. **Best for**: teams wanting multi-channel messaging automation beyond email alone.
 
-- **[Mailtrain](https://github.com/Mailtrain-org/mailtrain)** [![GitHub stars](https://img.shields.io/github/stars/Mailtrain-org/mailtrain?style=social&color=white)](https://github.com/Mailtrain-org/mailtrain/stargazers)  
+- **[Mailtrain](https://github.com/Mailtrain-org/mailtrain)** [![GitHub_Stars](https://img.shields.io/github/stars/Mailtrain-org/mailtrain?style=social&color=white)](https://github.com/Mailtrain-org/mailtrain/stargazers)  
   **Self-hosted newsletter platform** for campaign sending, subscriber lists, and template management. **Best for**: simple newsletter campaigns without the full Mautic feature set.
 
-- **[Krayin CRM](https://github.com/krayin/laravel-crm)** [![GitHub stars](https://img.shields.io/github/stars/krayin/laravel-crm?style=social&color=white)](https://github.com/krayin/laravel-crm/stargazers)  
+- **[Krayin CRM](https://github.com/krayin/laravel-crm)** [![GitHub_Stars](https://img.shields.io/github/stars/krayin/laravel-crm?style=social&color=white)](https://github.com/krayin/laravel-crm/stargazers)  
   **Free and open-source Laravel CRM**—Laravel + Vue.js. **Features**: real-time record monitoring, lead and opportunity management, email interaction tracking, ACL, Kanban visual leads, unlimited custom fields, and modular design. **Best for**: SMEs and Laravel developers wanting complete customer lifecycle management.
 
 
 
-**Frameworks for building custom systems**: For **mature marketing automation with visual campaign builder and behavioral triggers**, **Mautic** provides the deepest open-source feature set—8,700+ stars, multi-channel campaigns, smart segmentation, and native CRM integrations . For **a modern, agent-first CRM with custom objects and full API**, **Twenty** offers Salesforce-alternative capabilities with no per-seat fees . For **Laravel-based CRM with Kanban leads and ACL**, **Krayin CRM** provides 8,800+ stars and modular design . For **high-performance self-hosted email campaigns**, **Listmonk** delivers a single-binary newsletter manager with visual drag-and-drop builder and SQL segmentation . For **email sending infrastructure**, **Postal** provides a self-hosted SMTP server alternative to Sendgrid/Mailgun . **No open-source project matches HubSpot's or ActiveCampaign's managed deliverability and pre-built marketing content**—open-source gives you the automation engine; commercial SaaS gives you the sending infrastructure and content library.
+**Frameworks for building custom systems**: For **mature marketing automation with visual campaign builder and behavioral triggers**, **Mautic** provides the deepest open-source feature set—8,700+ stars, multi-channel campaigns, smart segmentation, and native CRM integrations . For **a modern, agent-first CRM with custom objects and full API**, **Twenty** offers Salesforce-alternative capabilities with no per-seat fees . For **Laravel-based CRM with Kanban leads and ACL**, **Krayin CRM** provides 8,800+ GitHub_Stars and modular design . For **high-performance self-hosted email campaigns**, **Listmonk** delivers a single-binary newsletter manager with visual drag-and-drop builder and SQL segmentation . For **email sending infrastructure**, **Postal** provides a self-hosted SMTP server alternative to Sendgrid/Mailgun . **No open-source project matches HubSpot's or ActiveCampaign's managed deliverability and pre-built marketing content**—open-source gives you the automation engine; commercial SaaS gives you the sending infrastructure and content library.
 
 
 
